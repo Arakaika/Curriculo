@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+a {   
+  text-decoration:none;
+  color: rgb(211, 211, 211);
+}
+body {
+  font-family: Arial;
+  color: lightgray;
+  margin: 0;
+  background-color: #021c1e;
+}
+.navbar {
+  display: flex;
+  border-bottom: 2px solid #6fb98f;
+}
+.tab:hover {
+  background-color: #2c7873;
+  color: white;
+}
+.tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 1px solid #6fb98f;
+  border-bottom: none;
+  background: #004445;
+  margin-right: 5px;
+  border-radius: 5px 5px 0 0;
+}
+.tab.activa {
+  background: #004445;
+  font-weight: bold;
+}
+.contenido-tab {
+  display: none;
+  padding: 20px;
+  border: 1px solid #6fb98f;
+  border-top: none;
+  background-color: #004445;
+}
+.contenido-tab.activa {
+  display: block;
+}
+.container {  
+  display: flex;
+  flex-wrap: wrap;
+  margin: auto;
+  max-width: fit-content;
+}
+.side {
+  flex: 30%;
+  background-color: #021c1e;
+  padding: 20px;
+}
+.main {
+  flex: 70%;
+  background-color: #021c1e;
+  padding: 20px;
+}
+table p {
+  text-align:left;
+}
+progress {
+  width: 100%;
+  height: 20px;
+  border-radius: 5px;
+}
+ul {
+  text-align:left;
+}
+footer .logoUnexca {
+  display: flex;
+  align-items: left;
+  font-size: 0.8em;
+  gap: 30px;
+}
+
+#foto {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+#tooltipWhatsapp {
+  position: absolute;
+  padding: 15px;
+  background: #004445;
+  border: 1px solid #6fb98f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  z-index: 100;
+}
+#tooltipWhatsapp a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+#tooltipTelegram {
+  position: absolute;
+  padding: 15px;
+  background: #004445;
+  border: 1px solid #6fb98f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  z-index: 100;
+}
+#tooltipTelegram a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+#tooltipYoutube {
+  position: absolute;
+  padding: 15px;
+  background: #004445;
+  border: 1px solid #6fb98f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  z-index: 100;
+}
+#tooltipYoutube a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+#tooltipFacebook {
+  position: absolute;
+  padding: 15px;
+  background: #004445;
+  border: 1px solid #6fb98f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  z-index: 100;
+}
+#tooltipFacebook a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+#tooltipInstagram {
+  position: absolute;
+  padding: 15px;
+  background: #004445;
+  border: 1px solid #6fb98f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  z-index: 100;
+}
+#tooltipInstagram a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.hidden {
+  display: none;
+}
+
+@media screen and (min-width: 700px) {
+  .container, .navbar {
+    flex-direction: row;
+  }
+}
